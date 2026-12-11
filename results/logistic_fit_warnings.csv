@@ -1,0 +1,4 @@
+"Model","Warning"
+"Logistic","glm.fit: fitted probabilities numerically 0 or 1 occurred"
+"Logistic","glm.fit: algorithm did not converge"
+"Logistic_Top8","glm.fit: fitted probabilities numerically 0 or 1 occurred"

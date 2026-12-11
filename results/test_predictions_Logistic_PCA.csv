@@ -1,0 +1,8 @@
+"subject","prob","status"
+"phon_R01_S01",0.999723107983503,"Parkinsons"
+"phon_R01_S05",0.998945128236444,"Parkinsons"
+"phon_R01_S13",0.906632965136978,"Healthy"
+"phon_R01_S33",0.998127234833435,"Parkinsons"
+"phon_R01_S35",0.999791082080342,"Parkinsons"
+"phon_R01_S37",0.971917961729514,"Parkinsons"
+"phon_R01_S50",0.643172522253757,"Healthy"
