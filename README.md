@@ -4,6 +4,8 @@ Can short voice recordings tell people with Parkinson's disease apart from healt
 
 This project compares six machine-learning configurations on the UCI Parkinsons voice dataset in R, using **participant-level validation** so that no person's recordings appear in both training and testing. The models look strong in cross-validation, but a strict holdout test shows they cannot yet recognise healthy voices in new people. The project documents why.
 
+ ![Parkinson's Disease Classification Using Voice Biomarkers](images/banner.png)
+
 *Graduate course project · ASDS 6303 Data Mining with Information Visualization · University of Texas at Arlington · Fall 2026*
 
 > **Research use only.** This is a data mining study on a small public dataset, not a clinical or diagnostic tool.
